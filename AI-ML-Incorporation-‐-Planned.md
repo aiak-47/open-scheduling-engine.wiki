@@ -16,12 +16,13 @@ Phase 3 | (Future) Reinforcement learning or ranking models for optimal scheduli
 ***
 
 ## 🧠 Conflict Prediction Pipeline
-`graph TD`
-  `A[Ingestion: MongoDB] --> B[Feature Extraction]`
-  `B --> C[Conflict Labeling]`
-  `C --> D[Dataset Assembly (pandas)]`
-  `D --> E[ML Training (XGBoost)]`
-  `E --> F[Inference API (/conflicts/check)]`
-  `F --> G[Feedback Loop (Future)]`
+`graph TD
+  A[Ingestion: MongoDB] --> B[Feature Extraction]
+  B --> C[Conflict Labeling]
+  C --> D[Dataset Assembly (pandas)]
+  D --> E[ML Training (XGBoost)]
+  E --> F[Inference API (/conflicts/check)]
+  F --> G[Feedback Loop (Future)]
+`
 
 ***
